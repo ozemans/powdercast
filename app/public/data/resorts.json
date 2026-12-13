@@ -23,10 +23,10 @@
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.4,
-    "snow_48h": 1.4,
-    "snow_14d": 12.0,
-    "current_temp": 30.6,
-    "conditions": "Clear"
+    "snow_48h": 1.7,
+    "snow_14d": 9.8,
+    "current_temp": 10.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "breckenridge",
@@ -51,11 +51,11 @@
     "webcam_url": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Denver",
     "operating_season": "Nov-May",
-    "snow_24h": 0.3,
-    "snow_48h": 1.3,
-    "snow_14d": 10.5,
-    "current_temp": 26.4,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 1.1,
+    "snow_14d": 7.8,
+    "current_temp": 3.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "aspen-snowmass",
@@ -80,11 +80,11 @@
     "webcam_url": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.4,
-    "snow_48h": 0.9,
-    "snow_14d": 9.1,
-    "current_temp": 29.9,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 0.4,
+    "snow_14d": 9.3,
+    "current_temp": 8.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "steamboat",
@@ -109,11 +109,11 @@
     "webcam_url": "https://www.steamboat.com/the-mountain/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.8,
-    "snow_48h": 3.4,
-    "snow_14d": 15.9,
-    "current_temp": 32.4,
-    "conditions": "Clear"
+    "snow_24h": 1.7,
+    "snow_48h": 4.4,
+    "snow_14d": 16.3,
+    "current_temp": 14.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "copper-mountain",
@@ -138,11 +138,11 @@
     "webcam_url": "https://www.coppercolorado.com/the-mountain/conditions-weather/web-cams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.7,
-    "snow_48h": 2.2,
-    "snow_14d": 11.7,
-    "current_temp": 24.9,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 1.7,
+    "snow_14d": 8.1,
+    "current_temp": 1.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "winter-park",
@@ -167,11 +167,11 @@
     "webcam_url": "https://www.winterparkresort.com/the-mountain/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.8,
-    "snow_48h": 2.3,
-    "snow_14d": 15.0,
-    "current_temp": 27.1,
-    "conditions": "Clear"
+    "snow_24h": 0.5,
+    "snow_48h": 1.3,
+    "snow_14d": 10.3,
+    "current_temp": 8.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "keystone",
@@ -196,11 +196,11 @@
     "webcam_url": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.3,
-    "snow_48h": 1.8,
-    "snow_14d": 11.8,
-    "current_temp": 27.2,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 1.6,
+    "snow_14d": 8.6,
+    "current_temp": 4.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "arapahoe-basin",
@@ -225,11 +225,11 @@
     "webcam_url": "https://www.arapahoebasin.com/snow-conditions/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Oct-Jun",
-    "snow_24h": 0.5,
-    "snow_48h": 2.0,
-    "snow_14d": 13.1,
-    "current_temp": 22.4,
-    "conditions": "Clear"
+    "snow_24h": 0.6,
+    "snow_48h": 2.3,
+    "snow_14d": 10.8,
+    "current_temp": -1.9,
+    "conditions": "Overcast"
   },
   {
     "slug": "telluride",
@@ -254,11 +254,11 @@
     "webcam_url": "https://www.tellurideskiresort.com/the-mountain/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.5,
-    "snow_48h": 1.6,
-    "snow_14d": 7.8,
-    "current_temp": 28.8,
-    "conditions": "Clear"
+    "snow_24h": 0.4,
+    "snow_48h": 1.0,
+    "snow_14d": 9.7,
+    "current_temp": 12.7,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "crested-butte",
@@ -283,11 +283,11 @@
     "webcam_url": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.3,
-    "snow_14d": 6.9,
-    "current_temp": 26.4,
-    "conditions": "Clear"
+    "snow_24h": 0.1,
+    "snow_48h": 0.2,
+    "snow_14d": 8.2,
+    "current_temp": 5.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "loveland",
@@ -312,11 +312,11 @@
     "webcam_url": "https://skiloveland.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Oct-May",
-    "snow_24h": 0.9,
-    "snow_48h": 3.4,
-    "snow_14d": 16.6,
-    "current_temp": 22.0,
-    "conditions": "Clear"
+    "snow_24h": 0.8,
+    "snow_48h": 4.2,
+    "snow_14d": 12.9,
+    "current_temp": -2.1,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "monarch-mountain",
@@ -342,10 +342,10 @@
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 5.1,
-    "current_temp": 23.3,
-    "conditions": "Clear"
+    "snow_48h": 0.0,
+    "snow_14d": 8.8,
+    "current_temp": 4.5,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "wolf-creek",
@@ -370,10 +370,10 @@
     "webcam_url": "https://wolfcreekski.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 10.4,
-    "current_temp": 22.0,
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 11.0,
+    "current_temp": 8.6,
     "conditions": "Clear"
   },
   {
@@ -401,8 +401,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.1,
-    "snow_14d": 5.0,
-    "current_temp": 29.1,
+    "snow_14d": 6.8,
+    "current_temp": 15.5,
     "conditions": "Clear"
   },
   {
@@ -428,10 +428,10 @@
     "webcam_url": "https://www.eldora.com/the-mountain/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.6,
-    "snow_48h": 1.2,
-    "snow_14d": 9.4,
-    "current_temp": 28.8,
+    "snow_24h": 0.3,
+    "snow_48h": 0.9,
+    "snow_14d": 9.0,
+    "current_temp": 5.4,
     "conditions": "Clear"
   },
   {
@@ -457,11 +457,11 @@
     "webcam_url": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.2,
+    "snow_24h": 0.3,
     "snow_48h": 1.0,
-    "snow_14d": 9.4,
-    "current_temp": 31.4,
-    "conditions": "Clear"
+    "snow_14d": 9.3,
+    "current_temp": 12.2,
+    "conditions": "Overcast"
   },
   {
     "slug": "aspen-highlands",
@@ -486,11 +486,11 @@
     "webcam_url": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.2,
-    "snow_48h": 1.0,
-    "snow_14d": 9.9,
-    "current_temp": 30.2,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 0.8,
+    "snow_14d": 9.5,
+    "current_temp": 11.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "buttermilk",
@@ -515,11 +515,11 @@
     "webcam_url": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.2,
-    "snow_48h": 0.9,
-    "snow_14d": 10.3,
-    "current_temp": 28.4,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 0.7,
+    "snow_14d": 9.9,
+    "current_temp": 8.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "silverton-mountain",
@@ -544,11 +544,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.4,
-    "snow_48h": 1.5,
-    "snow_14d": 9.4,
-    "current_temp": 23.3,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 1.0,
+    "snow_14d": 10.2,
+    "current_temp": 6.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "sunlight-mountain",
@@ -573,11 +573,11 @@
     "webcam_url": "https://sunlightmtn.com/mountain/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.6,
-    "snow_14d": 9.0,
-    "current_temp": 30.2,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 0.4,
+    "snow_14d": 7.6,
+    "current_temp": 11.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "ski-cooper",
@@ -602,11 +602,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 1.2,
-    "snow_14d": 9.2,
-    "current_temp": 22.2,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 1.5,
+    "snow_14d": 8.9,
+    "current_temp": 0.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "powderhorn",
@@ -631,10 +631,10 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.6,
-    "snow_48h": 1.5,
-    "snow_14d": 5.4,
-    "current_temp": 29.9,
+    "snow_24h": 0.2,
+    "snow_48h": 0.7,
+    "snow_14d": 6.2,
+    "current_temp": 14.6,
     "conditions": "Clear"
   },
   {
@@ -660,10 +660,10 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 1.1,
-    "snow_14d": 12.0,
-    "current_temp": 28.0,
+    "snow_24h": 0.4,
+    "snow_48h": 0.9,
+    "snow_14d": 5.0,
+    "current_temp": 8.0,
     "conditions": "Clear"
   },
   {
@@ -689,11 +689,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.6,
-    "snow_48h": 3.0,
-    "snow_14d": 15.2,
-    "current_temp": 33.7,
-    "conditions": "Light Snow"
+    "snow_24h": 1.6,
+    "snow_48h": 3.8,
+    "snow_14d": 13.7,
+    "current_temp": 15.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "park-city",
@@ -718,11 +718,11 @@
     "webcam_url": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.7,
-    "snow_48h": 1.9,
-    "snow_14d": 9.0,
-    "current_temp": 19.8,
-    "conditions": "Snow"
+    "snow_24h": 0.9,
+    "snow_48h": 0.9,
+    "snow_14d": 7.2,
+    "current_temp": 12.4,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "snowbird",
@@ -747,10 +747,10 @@
     "webcam_url": "https://www.snowbird.com/mountain-cams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-May",
-    "snow_24h": 2.3,
-    "snow_48h": 5.2,
-    "snow_14d": 17.8,
-    "current_temp": 16.2,
+    "snow_24h": 2.0,
+    "snow_48h": 2.6,
+    "snow_14d": 11.9,
+    "current_temp": 10.0,
     "conditions": "Snow"
   },
   {
@@ -776,11 +776,11 @@
     "webcam_url": "https://www.alta.com/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 2.1,
-    "snow_48h": 5.0,
-    "snow_14d": 18.0,
-    "current_temp": 14.8,
-    "conditions": "Snow"
+    "snow_24h": 2.0,
+    "snow_48h": 2.7,
+    "snow_14d": 12.2,
+    "current_temp": 8.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "brighton",
@@ -805,11 +805,11 @@
     "webcam_url": "https://www.brightonresort.com/mountain/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 2.0,
-    "snow_48h": 4.7,
-    "snow_14d": 18.8,
-    "current_temp": 14.2,
-    "conditions": "Snow"
+    "snow_24h": 2.1,
+    "snow_48h": 2.7,
+    "snow_14d": 10.2,
+    "current_temp": 8.1,
+    "conditions": "Fog"
   },
   {
     "slug": "solitude",
@@ -834,11 +834,11 @@
     "webcam_url": "https://www.solitudemountain.com/mountain/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 2.0,
-    "snow_48h": 4.5,
-    "snow_14d": 17.5,
-    "current_temp": 16.4,
-    "conditions": "Snow"
+    "snow_24h": 1.9,
+    "snow_48h": 2.3,
+    "snow_14d": 9.5,
+    "current_temp": 10.9,
+    "conditions": "Overcast"
   },
   {
     "slug": "deer-valley",
@@ -863,11 +863,11 @@
     "webcam_url": "https://www.deervalley.com/mountain/webcams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.7,
-    "snow_48h": 2.1,
-    "snow_14d": 9.0,
-    "current_temp": 19.0,
-    "conditions": "Snow"
+    "snow_24h": 0.9,
+    "snow_48h": 0.9,
+    "snow_14d": 5.6,
+    "current_temp": 11.1,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "powder-mountain",
@@ -892,10 +892,10 @@
     "webcam_url": "https://www.powdermountain.com/webcams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 2.1,
-    "snow_48h": 5.1,
-    "snow_14d": 17.7,
-    "current_temp": 14.6,
+    "snow_24h": 2.9,
+    "snow_48h": 3.7,
+    "snow_14d": 13.4,
+    "current_temp": 10.5,
     "conditions": "Snow"
   },
   {
@@ -921,11 +921,11 @@
     "webcam_url": "https://www.snowbasin.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.4,
-    "snow_48h": 2.1,
-    "snow_14d": 11.9,
-    "current_temp": 21.6,
-    "conditions": "Snow"
+    "snow_24h": 0.6,
+    "snow_48h": 1.2,
+    "snow_14d": 7.1,
+    "current_temp": 15.6,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "brian-head",
@@ -952,8 +952,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.3,
-    "current_temp": 26.3,
+    "snow_14d": 4.0,
+    "current_temp": 9.3,
     "conditions": "Clear"
   },
   {
@@ -980,10 +980,10 @@
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.8,
-    "snow_48h": 2.7,
-    "snow_14d": 11.5,
-    "current_temp": 23.3,
-    "conditions": "Partly Cloudy"
+    "snow_48h": 1.1,
+    "snow_14d": 3.9,
+    "current_temp": 13.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "beaver-mountain",
@@ -1008,11 +1008,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.0,
-    "snow_48h": 4.0,
-    "snow_14d": 14.8,
-    "current_temp": 16.2,
-    "conditions": "Light Snow"
+    "snow_24h": 2.8,
+    "snow_48h": 3.3,
+    "snow_14d": 13.6,
+    "current_temp": 10.5,
+    "conditions": "Clear"
   },
   {
     "slug": "nordic-valley",
@@ -1037,11 +1037,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.3,
-    "snow_48h": 1.9,
-    "snow_14d": 9.5,
-    "current_temp": 25.6,
-    "conditions": "Clear"
+    "snow_24h": 1.0,
+    "snow_48h": 1.4,
+    "snow_14d": 6.2,
+    "current_temp": 19.4,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "cherry-peak",
@@ -1066,11 +1066,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.7,
-    "snow_48h": 4.4,
-    "snow_14d": 16.3,
-    "current_temp": 20.3,
-    "conditions": "Snow"
+    "snow_24h": 4.4,
+    "snow_48h": 5.1,
+    "snow_14d": 15.0,
+    "current_temp": 16.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "eagle-point",
@@ -1095,11 +1095,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.4,
-    "snow_14d": 8.0,
-    "current_temp": 24.8,
-    "conditions": "Clear"
+    "snow_24h": 0.1,
+    "snow_48h": 0.2,
+    "snow_14d": 3.2,
+    "current_temp": 8.9,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "mammoth-mountain",
@@ -1126,8 +1126,8 @@
     "operating_season": "Nov-Jun",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.9,
-    "current_temp": 22.3,
+    "snow_14d": 8.0,
+    "current_temp": 14.2,
     "conditions": "Clear"
   },
   {
@@ -1155,8 +1155,8 @@
     "operating_season": "Nov-May",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 12.1,
-    "current_temp": 34.3,
+    "snow_14d": 9.5,
+    "current_temp": 30.6,
     "conditions": "Clear"
   },
   {
@@ -1184,8 +1184,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.0,
-    "current_temp": 34.5,
+    "snow_14d": 3.3,
+    "current_temp": 27.7,
     "conditions": "Clear"
   },
   {
@@ -1213,8 +1213,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 11.0,
-    "current_temp": 28.7,
+    "snow_14d": 7.9,
+    "current_temp": 22.9,
     "conditions": "Clear"
   },
   {
@@ -1242,8 +1242,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.1,
-    "current_temp": 34.2,
+    "snow_14d": 4.0,
+    "current_temp": 30.0,
     "conditions": "Clear"
   },
   {
@@ -1271,8 +1271,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 13.0,
-    "current_temp": 30.7,
+    "snow_14d": 8.9,
+    "current_temp": 25.4,
     "conditions": "Clear"
   },
   {
@@ -1300,8 +1300,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 10.0,
-    "current_temp": 29.8,
+    "snow_14d": 7.4,
+    "current_temp": 26.1,
     "conditions": "Clear"
   },
   {
@@ -1329,8 +1329,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.7,
-    "current_temp": 44.6,
+    "snow_14d": 0.4,
+    "current_temp": 32.4,
     "conditions": "Clear"
   },
   {
@@ -1358,8 +1358,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.2,
-    "current_temp": 43.8,
+    "snow_14d": 0.7,
+    "current_temp": 34.2,
     "conditions": "Clear"
   },
   {
@@ -1387,8 +1387,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 14.1,
-    "current_temp": 29.9,
+    "snow_14d": 9.5,
+    "current_temp": 24.2,
     "conditions": "Clear"
   },
   {
@@ -1416,8 +1416,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.2,
-    "current_temp": 35.5,
+    "snow_14d": 7.5,
+    "current_temp": 37.2,
     "conditions": "Clear"
   },
   {
@@ -1445,8 +1445,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.5,
-    "current_temp": 22.6,
+    "snow_14d": 5.9,
+    "current_temp": 14.8,
     "conditions": "Clear"
   },
   {
@@ -1474,8 +1474,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.6,
-    "current_temp": 32.8,
+    "snow_14d": 4.2,
+    "current_temp": 24.3,
     "conditions": "Clear"
   },
   {
@@ -1503,8 +1503,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 11.2,
-    "current_temp": 35.0,
+    "snow_14d": 10.0,
+    "current_temp": 30.3,
     "conditions": "Clear"
   },
   {
@@ -1532,8 +1532,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 6.9,
-    "current_temp": 37.0,
+    "snow_14d": 5.4,
+    "current_temp": 35.7,
     "conditions": "Clear"
   },
   {
@@ -1561,8 +1561,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.5,
-    "current_temp": 43.6,
+    "snow_14d": 0.2,
+    "current_temp": 31.1,
     "conditions": "Clear"
   },
   {
@@ -1590,8 +1590,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.7,
-    "current_temp": 42.6,
+    "snow_14d": 0.9,
+    "current_temp": 36.6,
     "conditions": "Clear"
   },
   {
@@ -1619,8 +1619,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.6,
-    "current_temp": 36.8,
+    "snow_14d": 3.0,
+    "current_temp": 26.7,
     "conditions": "Clear"
   },
   {
@@ -1648,8 +1648,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 13.6,
-    "current_temp": 31.8,
+    "snow_14d": 10.6,
+    "current_temp": 26.9,
     "conditions": "Clear"
   },
   {
@@ -1675,11 +1675,11 @@
     "webcam_url": "https://www.crystalmountainresort.com/webcams",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
-    "snow_24h": 7.3,
-    "snow_48h": 10.0,
-    "snow_14d": 71.2,
-    "current_temp": 17.5,
-    "conditions": "Light Snow"
+    "snow_24h": 7.9,
+    "snow_48h": 12.9,
+    "snow_14d": 84.4,
+    "current_temp": 16.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "stevens-pass",
@@ -1704,11 +1704,11 @@
     "webcam_url": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
-    "snow_24h": 8.2,
-    "snow_48h": 12.0,
-    "snow_14d": 55.1,
-    "current_temp": 25.0,
-    "conditions": "Light Snow"
+    "snow_24h": 9.1,
+    "snow_48h": 11.8,
+    "snow_14d": 57.9,
+    "current_temp": 23.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "mt-baker",
@@ -1733,11 +1733,11 @@
     "webcam_url": "https://www.mtbaker.us/webcams/",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
-    "snow_24h": 5.6,
-    "snow_48h": 8.5,
-    "snow_14d": 82.0,
-    "current_temp": 24.2,
-    "conditions": "Light Snow"
+    "snow_24h": 3.7,
+    "snow_48h": 9.8,
+    "snow_14d": 73.9,
+    "current_temp": 22.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "mt-hood-meadows",
@@ -1762,11 +1762,11 @@
     "webcam_url": "https://www.skihood.com/mountain-conditions/webcams",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-May",
-    "snow_24h": 6.5,
-    "snow_48h": 9.3,
-    "snow_14d": 54.5,
-    "current_temp": 22.3,
-    "conditions": "Snow"
+    "snow_24h": 7.7,
+    "snow_48h": 12.6,
+    "snow_14d": 56.0,
+    "current_temp": 23.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "timberline",
@@ -1791,11 +1791,11 @@
     "webcam_url": "https://www.timberlinelodge.com/webcam",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-May",
-    "snow_24h": 11.9,
-    "snow_48h": 20.4,
-    "snow_14d": 75.8,
-    "current_temp": 19.8,
-    "conditions": "Heavy Snow"
+    "snow_24h": 19.4,
+    "snow_48h": 26.3,
+    "snow_14d": 78.4,
+    "current_temp": 20.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "mission-ridge",
@@ -1820,11 +1820,11 @@
     "webcam_url": "https://www.missionridge.com/webcams/",
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.0,
-    "snow_48h": 1.1,
-    "snow_14d": 14.2,
-    "current_temp": 25.7,
-    "conditions": "Mainly Clear"
+    "snow_24h": 1.3,
+    "snow_48h": 1.7,
+    "snow_14d": 18.9,
+    "current_temp": 24.3,
+    "conditions": "Clear"
   },
   {
     "slug": "snoqualmie-pass",
@@ -1849,11 +1849,11 @@
     "webcam_url": "https://summitatsnoqualmie.com/mountain-cams",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
-    "snow_24h": 4.9,
-    "snow_48h": 5.0,
-    "snow_14d": 34.1,
-    "current_temp": 30.0,
-    "conditions": "Snow"
+    "snow_24h": 2.2,
+    "snow_48h": 4.1,
+    "snow_14d": 38.4,
+    "current_temp": 29.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "mt-bachelor",
@@ -1878,11 +1878,11 @@
     "webcam_url": "https://www.mtbachelor.com/webcams/",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-May",
-    "snow_24h": 6.7,
-    "snow_48h": 12.6,
-    "snow_14d": 59.4,
-    "current_temp": 9.7,
-    "conditions": "Snow"
+    "snow_24h": 15.6,
+    "snow_48h": 19.1,
+    "snow_14d": 58.7,
+    "current_temp": 11.9,
+    "conditions": "Clear"
   },
   {
     "slug": "white-pass",
@@ -1908,10 +1908,10 @@
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
     "snow_24h": 8.8,
-    "snow_48h": 10.4,
-    "snow_14d": 53.8,
-    "current_temp": 24.9,
-    "conditions": "Light Snow"
+    "snow_48h": 11.7,
+    "snow_14d": 61.7,
+    "current_temp": 24.1,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "mt-hood-skibowl",
@@ -1936,11 +1936,11 @@
     "webcam_url": "https://www.skibowl.com/webcams",
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 3.2,
-    "snow_48h": 3.3,
-    "snow_14d": 26.2,
-    "current_temp": 28.5,
-    "conditions": "Overcast"
+    "snow_24h": 2.9,
+    "snow_48h": 5.2,
+    "snow_14d": 35.4,
+    "current_temp": 29.4,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "schweitzer",
@@ -1965,11 +1965,11 @@
     "webcam_url": "https://www.schweitzer.com/mountain/webcams/",
     "timezone": "America/Los_Angeles",
     "operating_season": "Nov-Apr",
-    "snow_24h": 3.9,
-    "snow_48h": 5.4,
-    "snow_14d": 23.8,
-    "current_temp": 24.2,
-    "conditions": "Clear"
+    "snow_24h": 4.0,
+    "snow_48h": 6.3,
+    "snow_14d": 28.3,
+    "current_temp": 18.8,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "49-degrees-north",
@@ -1994,11 +1994,11 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 2.3,
-    "snow_48h": 3.0,
-    "snow_14d": 12.1,
-    "current_temp": 27.8,
-    "conditions": "Mainly Clear"
+    "snow_24h": 1.0,
+    "snow_48h": 2.1,
+    "snow_14d": 13.1,
+    "current_temp": 21.9,
+    "conditions": "Overcast"
   },
   {
     "slug": "mt-spokane",
@@ -2023,10 +2023,10 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 4.2,
-    "snow_48h": 6.2,
-    "snow_14d": 20.9,
-    "current_temp": 25.3,
+    "snow_24h": 5.8,
+    "snow_48h": 7.3,
+    "snow_14d": 24.7,
+    "current_temp": 18.8,
     "conditions": "Clear"
   },
   {
@@ -2052,11 +2052,11 @@
     "webcam_url": "https://www.skihoodoo.com/webcam",
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 4.2,
-    "snow_48h": 5.9,
-    "snow_14d": 32.5,
-    "current_temp": 24.9,
-    "conditions": "Snow"
+    "snow_24h": 5.2,
+    "snow_48h": 7.5,
+    "snow_14d": 30.2,
+    "current_temp": 26.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "mt-ashland",
@@ -2082,10 +2082,10 @@
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 18.3,
-    "current_temp": 21.8,
-    "conditions": "Light Snow"
+    "snow_48h": 0.3,
+    "snow_14d": 17.8,
+    "current_temp": 23.6,
+    "conditions": "Clear"
   },
   {
     "slug": "willamette-pass",
@@ -2110,11 +2110,11 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 3.3,
-    "snow_14d": 28.3,
-    "current_temp": 24.2,
-    "conditions": "Light Snow"
+    "snow_24h": 2.5,
+    "snow_48h": 4.4,
+    "snow_14d": 28.7,
+    "current_temp": 26.0,
+    "conditions": "Clear"
   },
   {
     "slug": "big-sky",
@@ -2139,11 +2139,11 @@
     "webcam_url": "https://bigskyresort.com/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 1.1,
-    "snow_48h": 6.1,
-    "snow_14d": 20.0,
-    "current_temp": 14.2,
-    "conditions": "Light Snow"
+    "snow_24h": 3.9,
+    "snow_48h": 6.4,
+    "snow_14d": 20.2,
+    "current_temp": 7.9,
+    "conditions": "Overcast"
   },
   {
     "slug": "jackson-hole",
@@ -2168,10 +2168,10 @@
     "webcam_url": "https://www.jacksonhole.com/webcams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.2,
-    "snow_48h": 4.1,
-    "snow_14d": 16.7,
-    "current_temp": 20.0,
+    "snow_24h": 3.3,
+    "snow_48h": 3.7,
+    "snow_14d": 14.3,
+    "current_temp": 14.4,
     "conditions": "Clear"
   },
   {
@@ -2197,10 +2197,10 @@
     "webcam_url": "https://bridgerbowl.com/weather/webcams",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 7.0,
-    "snow_14d": 16.1,
-    "current_temp": 22.3,
+    "snow_24h": 6.7,
+    "snow_48h": 8.2,
+    "snow_14d": 15.1,
+    "current_temp": 13.0,
     "conditions": "Clear"
   },
   {
@@ -2226,11 +2226,11 @@
     "webcam_url": "https://skiwhitefish.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 2.5,
-    "snow_14d": 13.7,
-    "current_temp": 25.5,
-    "conditions": "Overcast"
+    "snow_24h": 2.3,
+    "snow_48h": 3.2,
+    "snow_14d": 19.0,
+    "current_temp": 20.3,
+    "conditions": "Clear"
   },
   {
     "slug": "red-lodge-mountain",
@@ -2255,10 +2255,10 @@
     "webcam_url": "https://www.redlodgemountain.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 1.1,
-    "snow_14d": 11.9,
-    "current_temp": 17.6,
+    "snow_24h": 0.3,
+    "snow_48h": 0.4,
+    "snow_14d": 4.9,
+    "current_temp": 9.6,
     "conditions": "Clear"
   },
   {
@@ -2284,11 +2284,11 @@
     "webcam_url": "https://www.grandtarghee.com/mountain/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 2.1,
-    "snow_48h": 9.8,
-    "snow_14d": 37.4,
-    "current_temp": 13.6,
-    "conditions": "Snow"
+    "snow_24h": 8.2,
+    "snow_48h": 10.5,
+    "snow_14d": 34.9,
+    "current_temp": 8.6,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "sun-valley",
@@ -2313,10 +2313,10 @@
     "webcam_url": "https://www.sunvalley.com/mountain-info/webcams/",
     "timezone": "America/Boise",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
+    "snow_24h": 0.1,
     "snow_48h": 0.1,
-    "snow_14d": 4.8,
-    "current_temp": 21.0,
+    "snow_14d": 3.2,
+    "current_temp": 18.6,
     "conditions": "Clear"
   },
   {
@@ -2342,11 +2342,11 @@
     "webcam_url": "https://brundage.com/webcams/",
     "timezone": "America/Boise",
     "operating_season": "Dec-Apr",
-    "snow_24h": 3.3,
-    "snow_48h": 8.0,
-    "snow_14d": 26.1,
-    "current_temp": 23.5,
-    "conditions": "Heavy Snow"
+    "snow_24h": 7.9,
+    "snow_48h": 8.7,
+    "snow_14d": 23.4,
+    "current_temp": 19.2,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "bogus-basin",
@@ -2371,11 +2371,11 @@
     "webcam_url": "https://bogusbasin.org/webcams/",
     "timezone": "America/Boise",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.5,
-    "snow_48h": 5.4,
-    "snow_14d": 15.5,
-    "current_temp": 20.6,
-    "conditions": "Partly Cloudy"
+    "snow_24h": 6.4,
+    "snow_48h": 6.7,
+    "snow_14d": 15.0,
+    "current_temp": 17.1,
+    "conditions": "Clear"
   },
   {
     "slug": "lookout-pass",
@@ -2400,11 +2400,11 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 3.4,
-    "snow_48h": 5.8,
-    "snow_14d": 30.6,
-    "current_temp": 24.6,
-    "conditions": "Snow"
+    "snow_24h": 4.5,
+    "snow_48h": 5.9,
+    "snow_14d": 33.6,
+    "current_temp": 16.8,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "silver-mountain",
@@ -2429,11 +2429,11 @@
     "webcam_url": "https://silvermt.com/webcams/",
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 2.5,
-    "snow_14d": 7.7,
-    "current_temp": 34.2,
-    "conditions": "Overcast"
+    "snow_24h": 2.4,
+    "snow_48h": 2.4,
+    "snow_14d": 6.8,
+    "current_temp": 29.5,
+    "conditions": "Clear"
   },
   {
     "slug": "tamarack",
@@ -2458,11 +2458,11 @@
     "webcam_url": "https://tamarackidaho.com/webcams/",
     "timezone": "America/Boise",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.4,
-    "snow_48h": 3.8,
-    "snow_14d": 16.1,
-    "current_temp": 25.3,
-    "conditions": "Clear"
+    "snow_24h": 4.2,
+    "snow_48h": 4.4,
+    "snow_14d": 14.5,
+    "current_temp": 21.8,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "snow-king-mountain",
@@ -2487,11 +2487,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.1,
+    "snow_24h": 2.8,
     "snow_48h": 3.3,
-    "snow_14d": 15.6,
-    "current_temp": 20.8,
-    "conditions": "Light Snow"
+    "snow_14d": 12.6,
+    "current_temp": 15.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "lost-trail",
@@ -2516,10 +2516,10 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.3,
-    "snow_48h": 3.2,
-    "snow_14d": 15.2,
-    "current_temp": 15.7,
+    "snow_24h": 3.1,
+    "snow_48h": 3.4,
+    "snow_14d": 17.6,
+    "current_temp": 8.6,
     "conditions": "Clear"
   },
   {
@@ -2545,11 +2545,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 2.2,
-    "snow_48h": 5.3,
-    "snow_14d": 15.5,
-    "current_temp": 15.3,
-    "conditions": "Snow"
+    "snow_24h": 5.1,
+    "snow_48h": 5.8,
+    "snow_14d": 18.1,
+    "current_temp": 10.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "montana-snowbowl",
@@ -2574,11 +2574,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.9,
-    "snow_48h": 2.2,
-    "snow_14d": 8.1,
-    "current_temp": 27.7,
-    "conditions": "Light Snow"
+    "snow_24h": 1.7,
+    "snow_48h": 2.3,
+    "snow_14d": 10.4,
+    "current_temp": 23.1,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "showdown-montana",
@@ -2603,11 +2603,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 4.7,
-    "snow_48h": 9.1,
-    "snow_14d": 23.8,
-    "current_temp": 13.7,
-    "conditions": "Snow"
+    "snow_24h": 10.1,
+    "snow_48h": 10.2,
+    "snow_14d": 21.1,
+    "current_temp": 3.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "killington",
@@ -2633,10 +2633,10 @@
     "timezone": "America/New_York",
     "operating_season": "Oct-May",
     "snow_24h": 0.0,
-    "snow_48h": 0.3,
-    "snow_14d": 5.9,
-    "current_temp": 23.9,
-    "conditions": "Overcast"
+    "snow_48h": 0.2,
+    "snow_14d": 5.8,
+    "current_temp": 19.3,
+    "conditions": "Clear"
   },
   {
     "slug": "stowe",
@@ -2663,9 +2663,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.7,
-    "current_temp": 29.7,
-    "conditions": "Clear"
+    "snow_14d": 5.9,
+    "current_temp": 28.7,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "sugarbush",
@@ -2692,9 +2692,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.9,
-    "current_temp": 29.4,
-    "conditions": "Overcast"
+    "snow_14d": 3.8,
+    "current_temp": 27.5,
+    "conditions": "Clear"
   },
   {
     "slug": "jay-peak",
@@ -2719,11 +2719,11 @@
     "webcam_url": "https://jaypeakresort.com/webcams",
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.6,
+    "snow_24h": 0.2,
+    "snow_48h": 0.4,
     "snow_14d": 13.3,
-    "current_temp": 22.8,
-    "conditions": "Clear"
+    "current_temp": 21.0,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "sunday-river",
@@ -2748,11 +2748,11 @@
     "webcam_url": "https://www.sundayriver.com/webcams",
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 1.9,
-    "current_temp": 29.9,
-    "conditions": "Clear"
+    "snow_24h": 0.1,
+    "snow_48h": 0.1,
+    "snow_14d": 1.5,
+    "current_temp": 31.4,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "sugarloaf",
@@ -2777,11 +2777,11 @@
     "webcam_url": "https://www.sugarloaf.com/webcams",
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.5,
-    "snow_14d": 12.9,
-    "current_temp": 19.9,
-    "conditions": "Overcast"
+    "snow_24h": 0.5,
+    "snow_48h": 0.6,
+    "snow_14d": 5.7,
+    "current_temp": 18.0,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "bretton-woods",
@@ -2808,8 +2808,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.5,
-    "current_temp": 25.8,
+    "snow_14d": 5.8,
+    "current_temp": 28.5,
     "conditions": "Overcast"
   },
   {
@@ -2836,10 +2836,10 @@
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 5.2,
-    "current_temp": 24.3,
-    "conditions": "Clear"
+    "snow_48h": 0.1,
+    "snow_14d": 4.7,
+    "current_temp": 22.8,
+    "conditions": "Overcast"
   },
   {
     "slug": "cannon-mountain",
@@ -2865,10 +2865,10 @@
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 8.2,
-    "current_temp": 20.3,
-    "conditions": "Fog"
+    "snow_48h": 0.2,
+    "snow_14d": 6.4,
+    "current_temp": 19.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "stratton",
@@ -2895,9 +2895,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.1,
-    "current_temp": 32.1,
-    "conditions": "Overcast"
+    "snow_14d": 3.1,
+    "current_temp": 28.2,
+    "conditions": "Clear"
   },
   {
     "slug": "okemo",
@@ -2924,8 +2924,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.6,
-    "current_temp": 33.1,
+    "snow_14d": 1.7,
+    "current_temp": 29.5,
     "conditions": "Clear"
   },
   {
@@ -2953,9 +2953,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.3,
-    "current_temp": 27.6,
-    "conditions": "Overcast"
+    "snow_14d": 4.6,
+    "current_temp": 23.1,
+    "conditions": "Clear"
   },
   {
     "slug": "smugglers-notch",
@@ -2982,9 +2982,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.6,
-    "current_temp": 30.2,
-    "conditions": "Clear"
+    "snow_14d": 4.9,
+    "current_temp": 29.4,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "attitash",
@@ -3011,9 +3011,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 0.8,
-    "current_temp": 31.4,
-    "conditions": "Mainly Clear"
+    "snow_14d": 1.3,
+    "current_temp": 31.7,
+    "conditions": "Clear"
   },
   {
     "slug": "wildcat-mountain",
@@ -3040,8 +3040,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.7,
-    "current_temp": 27.4,
+    "snow_14d": 3.3,
+    "current_temp": 27.3,
     "conditions": "Overcast"
   },
   {
@@ -3069,8 +3069,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.5,
-    "current_temp": 30.1,
+    "snow_14d": 3.8,
+    "current_temp": 27.9,
     "conditions": "Clear"
   },
   {
@@ -3098,9 +3098,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.4,
-    "current_temp": 28.0,
-    "conditions": "Clear"
+    "snow_14d": 5.6,
+    "current_temp": 24.9,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "pico-mountain",
@@ -3127,9 +3127,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.0,
-    "current_temp": 30.3,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 2.9,
+    "current_temp": 28.1,
+    "conditions": "Clear"
   },
   {
     "slug": "bromley",
@@ -3156,9 +3156,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.8,
-    "current_temp": 28.8,
-    "conditions": "Overcast"
+    "snow_14d": 3.9,
+    "current_temp": 25.0,
+    "conditions": "Clear"
   },
   {
     "slug": "burke-mountain",
@@ -3185,9 +3185,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.8,
-    "current_temp": 28.4,
-    "conditions": "Clear"
+    "snow_14d": 3.9,
+    "current_temp": 29.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "magic-mountain",
@@ -3214,9 +3214,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.3,
-    "current_temp": 32.6,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 1.4,
+    "current_temp": 30.3,
+    "conditions": "Clear"
   },
   {
     "slug": "waterville-valley",
@@ -3244,8 +3244,8 @@
     "snow_24h": 0.0,
     "snow_48h": 0.0,
     "snow_14d": 2.1,
-    "current_temp": 29.6,
-    "conditions": "Clear"
+    "current_temp": 28.6,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "cranmore-mountain",
@@ -3272,9 +3272,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.0,
-    "current_temp": 30.8,
-    "conditions": "Mainly Clear"
+    "snow_14d": 1.2,
+    "current_temp": 31.8,
+    "conditions": "Clear"
   },
   {
     "slug": "gunstock-mountain",
@@ -3301,9 +3301,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.6,
-    "current_temp": 33.3,
-    "conditions": "Mainly Clear"
+    "snow_14d": 1.3,
+    "current_temp": 32.1,
+    "conditions": "Clear"
   },
   {
     "slug": "ragged-mountain",
@@ -3331,7 +3331,7 @@
     "snow_24h": 0.0,
     "snow_48h": 0.0,
     "snow_14d": 1.2,
-    "current_temp": 33.3,
+    "current_temp": 31.5,
     "conditions": "Clear"
   },
   {
@@ -3357,11 +3357,11 @@
     "webcam_url": null,
     "timezone": "America/New_York",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.0,
+    "snow_24h": 0.1,
     "snow_48h": 0.1,
-    "snow_14d": 8.3,
-    "current_temp": 21.6,
-    "conditions": "Clear"
+    "snow_14d": 4.3,
+    "current_temp": 20.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "shawnee-peak",
@@ -3388,8 +3388,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.4,
-    "current_temp": 31.3,
+    "snow_14d": 1.3,
+    "current_temp": 31.7,
     "conditions": "Clear"
   },
   {
@@ -3417,9 +3417,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.5,
-    "current_temp": 35.5,
-    "conditions": "Mainly Clear"
+    "snow_14d": 1.4,
+    "current_temp": 31.6,
+    "conditions": "Clear"
   },
   {
     "slug": "mount-sunapee",
@@ -3447,8 +3447,8 @@
     "snow_24h": 0.0,
     "snow_48h": 0.0,
     "snow_14d": 1.5,
-    "current_temp": 32.3,
-    "conditions": "Partly Cloudy"
+    "current_temp": 30.0,
+    "conditions": "Clear"
   },
   {
     "slug": "berkshire-east",
@@ -3475,9 +3475,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.4,
-    "current_temp": 37.5,
-    "conditions": "Light Drizzle"
+    "snow_14d": 0.6,
+    "current_temp": 33.0,
+    "conditions": "Clear"
   },
   {
     "slug": "jiminy-peak",
@@ -3504,9 +3504,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.7,
-    "current_temp": 34.5,
-    "conditions": "Overcast"
+    "snow_14d": 1.3,
+    "current_temp": 30.0,
+    "conditions": "Clear"
   },
   {
     "slug": "whiteface",
@@ -3531,11 +3531,11 @@
     "webcam_url": "https://www.whiteface.com/webcams",
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
+    "snow_24h": 0.2,
     "snow_48h": 0.5,
-    "snow_14d": 10.8,
-    "current_temp": 21.5,
-    "conditions": "Overcast"
+    "snow_14d": 11.0,
+    "current_temp": 15.1,
+    "conditions": "Clear"
   },
   {
     "slug": "gore-mountain",
@@ -3561,9 +3561,9 @@
     "timezone": "America/New_York",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 1.1,
-    "current_temp": 32.4,
+    "snow_48h": 0.0,
+    "snow_14d": 1.4,
+    "current_temp": 27.6,
     "conditions": "Clear"
   },
   {
@@ -3591,9 +3591,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.6,
-    "current_temp": 31.0,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 1.4,
+    "current_temp": 27.7,
+    "conditions": "Clear"
   },
   {
     "slug": "windham-mountain",
@@ -3620,9 +3620,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.9,
-    "current_temp": 34.0,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 1.0,
+    "current_temp": 29.3,
+    "conditions": "Clear"
   },
   {
     "slug": "camelback",
@@ -3649,9 +3649,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.4,
-    "current_temp": 36.6,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 0.4,
+    "current_temp": 33.1,
+    "conditions": "Clear"
   },
   {
     "slug": "jack-frost",
@@ -3678,9 +3678,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.9,
-    "current_temp": 34.4,
-    "conditions": "Light Drizzle"
+    "snow_14d": 0.6,
+    "current_temp": 31.3,
+    "conditions": "Clear"
   },
   {
     "slug": "seven-springs",
@@ -3707,8 +3707,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 7.9,
-    "current_temp": 31.2,
+    "snow_14d": 4.1,
+    "current_temp": 36.6,
     "conditions": "Clear"
   },
   {
@@ -3736,8 +3736,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.3,
-    "current_temp": 32.4,
+    "snow_14d": 4.9,
+    "current_temp": 36.5,
     "conditions": "Clear"
   },
   {
@@ -3765,9 +3765,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 10.6,
-    "current_temp": 23.7,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 5.0,
+    "current_temp": 30.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "wintergreen",
@@ -3794,9 +3794,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.6,
-    "current_temp": 31.7,
-    "conditions": "Clear"
+    "snow_14d": 0.2,
+    "current_temp": 34.8,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "massanutten",
@@ -3823,9 +3823,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.7,
-    "current_temp": 37.4,
-    "conditions": "Clear"
+    "snow_14d": 0.1,
+    "current_temp": 40.0,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "wisp",
@@ -3852,9 +3852,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.8,
-    "current_temp": 31.8,
-    "conditions": "Light Snow"
+    "snow_14d": 2.8,
+    "current_temp": 36.3,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "canaan-valley",
@@ -3881,9 +3881,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.8,
-    "current_temp": 31.5,
-    "conditions": "Clear"
+    "snow_14d": 4.2,
+    "current_temp": 39.0,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "timberline-mountain-wv",
@@ -3910,9 +3910,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 9.9,
-    "current_temp": 27.2,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 4.7,
+    "current_temp": 33.8,
+    "conditions": "Overcast"
   },
   {
     "slug": "elk-mountain",
@@ -3939,8 +3939,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.8,
-    "current_temp": 36.2,
+    "snow_14d": 0.7,
+    "current_temp": 32.4,
     "conditions": "Clear"
   },
   {
@@ -3968,9 +3968,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.2,
-    "current_temp": 39.7,
-    "conditions": "Light Drizzle"
+    "snow_14d": 0.4,
+    "current_temp": 36.0,
+    "conditions": "Clear"
   },
   {
     "slug": "greek-peak",
@@ -3996,10 +3996,10 @@
     "timezone": "America/New_York",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 3.3,
-    "current_temp": 34.9,
-    "conditions": "Partly Cloudy"
+    "snow_48h": 0.0,
+    "snow_14d": 2.2,
+    "current_temp": 32.2,
+    "conditions": "Clear"
   },
   {
     "slug": "bristol-mountain",
@@ -4026,9 +4026,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.6,
-    "current_temp": 35.5,
-    "conditions": "Overcast"
+    "snow_14d": 2.2,
+    "current_temp": 37.0,
+    "conditions": "Clear"
   },
   {
     "slug": "belleayre-mountain",
@@ -4055,8 +4055,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.0,
-    "current_temp": 32.1,
+    "snow_14d": 1.8,
+    "current_temp": 28.2,
     "conditions": "Clear"
   },
   {
@@ -4084,9 +4084,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.9,
-    "current_temp": 30.8,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 2.2,
+    "current_temp": 27.1,
+    "conditions": "Clear"
   },
   {
     "slug": "appalachian-ski-mountain",
@@ -4113,8 +4113,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.3,
-    "current_temp": 33.1,
+    "snow_14d": 0.2,
+    "current_temp": 37.4,
     "conditions": "Clear"
   },
   {
@@ -4142,8 +4142,8 @@
     "operating_season": "Nov-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 9.2,
-    "current_temp": 25.8,
+    "snow_14d": 1.5,
+    "current_temp": 32.4,
     "conditions": "Clear"
   },
   {
@@ -4171,8 +4171,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.2,
-    "current_temp": 27.4,
+    "snow_14d": 2.2,
+    "current_temp": 34.2,
     "conditions": "Clear"
   },
   {
@@ -4200,8 +4200,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 6.2,
-    "current_temp": 27.8,
+    "snow_14d": 1.3,
+    "current_temp": 37.1,
     "conditions": "Clear"
   },
   {
@@ -4229,8 +4229,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.7,
-    "current_temp": 39.7,
+    "snow_14d": 0.3,
+    "current_temp": 38.5,
     "conditions": "Clear"
   },
   {
@@ -4258,8 +4258,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.5,
-    "current_temp": 41.2,
+    "snow_14d": 0.2,
+    "current_temp": 38.0,
     "conditions": "Clear"
   },
   {
@@ -4287,8 +4287,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.2,
-    "current_temp": 38.7,
+    "snow_14d": 0.5,
+    "current_temp": 40.8,
     "conditions": "Clear"
   },
   {
@@ -4316,8 +4316,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.5,
-    "current_temp": 40.4,
+    "snow_14d": 0.5,
+    "current_temp": 36.2,
     "conditions": "Clear"
   },
   {
@@ -4343,10 +4343,10 @@
     "webcam_url": null,
     "timezone": "America/New_York",
     "operating_season": "Mar-Jun",
-    "snow_24h": 0.0,
-    "snow_48h": 0.3,
-    "snow_14d": 11.2,
-    "current_temp": 18.5,
+    "snow_24h": 0.6,
+    "snow_48h": 0.7,
+    "snow_14d": 7.8,
+    "current_temp": 17.1,
     "conditions": "Fog"
   },
   {
@@ -4372,11 +4372,11 @@
     "webcam_url": "https://www.skitaos.com/webcams",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 1.1,
-    "snow_48h": 1.1,
-    "snow_14d": 6.2,
-    "current_temp": 30.3,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 0.3,
+    "snow_14d": 8.4,
+    "current_temp": 20.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "ski-santa-fe",
@@ -4401,11 +4401,11 @@
     "webcam_url": "https://www.skisantafe.com/webcam/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 5.7,
-    "snow_48h": 5.8,
-    "snow_14d": 9.9,
-    "current_temp": 24.8,
-    "conditions": "Clear"
+    "snow_24h": 2.4,
+    "snow_48h": 2.4,
+    "snow_14d": 12.3,
+    "current_temp": 16.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "angel-fire",
@@ -4430,10 +4430,10 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 1.7,
-    "snow_48h": 1.9,
-    "snow_14d": 4.7,
-    "current_temp": 34.6,
+    "snow_24h": 2.0,
+    "snow_48h": 2.1,
+    "snow_14d": 8.1,
+    "current_temp": 24.9,
     "conditions": "Clear"
   },
   {
@@ -4459,10 +4459,10 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 5.9,
-    "snow_48h": 6.1,
-    "snow_14d": 10.1,
-    "current_temp": 28.8,
+    "snow_24h": 2.6,
+    "snow_48h": 2.7,
+    "snow_14d": 9.8,
+    "current_temp": 16.8,
     "conditions": "Clear"
   },
   {
@@ -4488,10 +4488,10 @@
     "webcam_url": "https://www.skiapache.com/webcams/",
     "timezone": "America/Denver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 2.2,
-    "snow_14d": 4.9,
-    "current_temp": 31.1,
+    "snow_24h": 0.6,
+    "snow_48h": 0.6,
+    "snow_14d": 9.9,
+    "current_temp": 28.6,
     "conditions": "Clear"
   },
   {
@@ -4519,8 +4519,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.8,
-    "current_temp": 32.7,
+    "snow_14d": 5.6,
+    "current_temp": 26.0,
     "conditions": "Clear"
   },
   {
@@ -4546,10 +4546,10 @@
     "webcam_url": null,
     "timezone": "America/Phoenix",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 5.9,
-    "current_temp": 33.4,
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 7.1,
+    "current_temp": 26.5,
     "conditions": "Clear"
   },
   {
@@ -4577,8 +4577,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.3,
-    "current_temp": 33.5,
+    "snow_14d": 1.5,
+    "current_temp": 20.8,
     "conditions": "Clear"
   },
   {
@@ -4604,11 +4604,11 @@
     "webcam_url": "https://www.lutsen.com/webcams",
     "timezone": "America/Chicago",
     "operating_season": "Nov-Apr",
-    "snow_24h": 1.3,
-    "snow_48h": 1.3,
-    "snow_14d": 3.9,
-    "current_temp": 32.4,
-    "conditions": "Clear"
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 3.3,
+    "current_temp": 32.9,
+    "conditions": "Snow"
   },
   {
     "slug": "spirit-mountain",
@@ -4633,11 +4633,11 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Nov-Mar",
-    "snow_24h": 1.5,
-    "snow_48h": 1.5,
-    "snow_14d": 5.7,
-    "current_temp": 33.9,
-    "conditions": "Partly Cloudy"
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 0.9,
+    "current_temp": 29.5,
+    "conditions": "Snow"
   },
   {
     "slug": "giants-ridge",
@@ -4662,10 +4662,10 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Nov-Mar",
-    "snow_24h": 0.9,
-    "snow_48h": 0.9,
-    "snow_14d": 3.8,
-    "current_temp": 32.6,
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 2.7,
+    "current_temp": 25.9,
     "conditions": "Overcast"
   },
   {
@@ -4693,9 +4693,9 @@
     "operating_season": "Nov-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 7.0,
-    "current_temp": 32.6,
-    "conditions": "Clear"
+    "snow_14d": 11.5,
+    "current_temp": 43.6,
+    "conditions": "Overcast"
   },
   {
     "slug": "devils-head",
@@ -4722,9 +4722,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 6.6,
-    "current_temp": 34.3,
-    "conditions": "Clear"
+    "snow_14d": 13.2,
+    "current_temp": 46.8,
+    "conditions": "Overcast"
   },
   {
     "slug": "cascade-mountain",
@@ -4751,9 +4751,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.4,
-    "current_temp": 35.1,
-    "conditions": "Clear"
+    "snow_14d": 12.1,
+    "current_temp": 48.8,
+    "conditions": "Drizzle"
   },
   {
     "slug": "boyne-mountain",
@@ -4779,10 +4779,10 @@
     "timezone": "America/Detroit",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 7.4,
-    "current_temp": 27.7,
-    "conditions": "Clear"
+    "snow_48h": 0.1,
+    "snow_14d": 8.2,
+    "current_temp": 42.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "boyne-highlands",
@@ -4808,10 +4808,10 @@
     "timezone": "America/Detroit",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 7.9,
-    "current_temp": 31.1,
-    "conditions": "Mainly Clear"
+    "snow_48h": 0.1,
+    "snow_14d": 5.7,
+    "current_temp": 44.3,
+    "conditions": "Clear"
   },
   {
     "slug": "crystal-mountain-mi",
@@ -4838,9 +4838,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 7.0,
-    "current_temp": 28.6,
-    "conditions": "Clear"
+    "snow_14d": 6.3,
+    "current_temp": 47.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "nubs-nob",
@@ -4867,8 +4867,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.4,
-    "current_temp": 29.1,
+    "snow_14d": 7.5,
+    "current_temp": 43.9,
     "conditions": "Clear"
   },
   {
@@ -4894,11 +4894,11 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Dec-Mar",
-    "snow_24h": 1.2,
-    "snow_48h": 1.2,
-    "snow_14d": 16.8,
-    "current_temp": 32.8,
-    "conditions": "Clear"
+    "snow_24h": 0.0,
+    "snow_48h": 0.3,
+    "snow_14d": 14.1,
+    "current_temp": 37.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "searchmont",
@@ -4925,9 +4925,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.1,
     "snow_48h": 0.1,
-    "snow_14d": 13.1,
-    "current_temp": 27.5,
-    "conditions": "Clear"
+    "snow_14d": 15.2,
+    "current_temp": 38.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "shanty-creek",
@@ -4954,8 +4954,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 6.6,
-    "current_temp": 28.8,
+    "snow_14d": 7.4,
+    "current_temp": 45.6,
     "conditions": "Clear"
   },
   {
@@ -4982,10 +4982,10 @@
     "timezone": "America/Detroit",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 7.2,
-    "current_temp": 28.5,
-    "conditions": "Clear"
+    "snow_48h": 0.1,
+    "snow_14d": 5.7,
+    "current_temp": 45.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "afton-alps",
@@ -5010,11 +5010,11 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.7,
-    "snow_48h": 0.7,
-    "snow_14d": 11.7,
-    "current_temp": 40.8,
-    "conditions": "Clear"
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 2.8,
+    "current_temp": 30.8,
+    "conditions": "Snow"
   },
   {
     "slug": "welch-village",
@@ -5039,11 +5039,11 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.7,
-    "snow_48h": 0.7,
-    "snow_14d": 13.4,
-    "current_temp": 40.4,
-    "conditions": "Clear"
+    "snow_24h": 0.0,
+    "snow_48h": 0.0,
+    "snow_14d": 3.8,
+    "current_temp": 30.6,
+    "conditions": "Snow"
   },
   {
     "slug": "hidden-valley-mo",
@@ -5068,11 +5068,11 @@
     "webcam_url": null,
     "timezone": "America/Chicago",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.0,
-    "snow_48h": 2.2,
-    "snow_14d": 3.4,
-    "current_temp": 50.2,
-    "conditions": "Clear"
+    "snow_24h": 0.2,
+    "snow_48h": 1.0,
+    "snow_14d": 1.4,
+    "current_temp": 53.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "perfect-north-slopes",
@@ -5099,9 +5099,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 0.6,
-    "current_temp": 37.0,
-    "conditions": "Clear"
+    "snow_14d": 0.4,
+    "current_temp": 53.7,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "mad-river-mountain",
@@ -5127,10 +5127,10 @@
     "timezone": "America/New_York",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 1.6,
-    "current_temp": 33.0,
-    "conditions": "Clear"
+    "snow_48h": 0.3,
+    "snow_14d": 1.4,
+    "current_temp": 49.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "boston-mills-brandywine",
@@ -5157,8 +5157,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.1,
-    "current_temp": 35.2,
+    "snow_14d": 2.3,
+    "current_temp": 45.2,
     "conditions": "Clear"
   },
   {
@@ -5186,8 +5186,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.5,
-    "current_temp": 35.6,
+    "snow_14d": 2.9,
+    "current_temp": 43.0,
     "conditions": "Clear"
   },
   {
@@ -5215,9 +5215,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.3,
-    "current_temp": 38.7,
-    "conditions": "Clear"
+    "snow_14d": 6.6,
+    "current_temp": 46.8,
+    "conditions": "Overcast"
   },
   {
     "slug": "ober-gatlinburg",
@@ -5245,7 +5245,7 @@
     "snow_24h": 0.0,
     "snow_48h": 0.0,
     "snow_14d": 2.1,
-    "current_temp": 36.9,
+    "current_temp": 45.4,
     "conditions": "Clear"
   },
   {
@@ -5273,8 +5273,8 @@
     "operating_season": "Dec-Feb",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 0.1,
-    "current_temp": 41.6,
+    "snow_14d": 0.7,
+    "current_temp": 48.4,
     "conditions": "Clear"
   },
   {
@@ -5302,9 +5302,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.7,
-    "current_temp": 34.6,
-    "conditions": "Mainly Clear"
+    "snow_14d": 1.2,
+    "current_temp": 32.0,
+    "conditions": "Clear"
   },
   {
     "slug": "ski-butternut",
@@ -5331,9 +5331,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.9,
-    "current_temp": 36.1,
-    "conditions": "Overcast"
+    "snow_14d": 0.6,
+    "current_temp": 29.0,
+    "conditions": "Clear"
   },
   {
     "slug": "catamount",
@@ -5360,9 +5360,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.7,
-    "current_temp": 36.3,
-    "conditions": "Overcast"
+    "snow_14d": 0.5,
+    "current_temp": 29.2,
+    "conditions": "Clear"
   },
   {
     "slug": "mount-bohemia",
@@ -5388,10 +5388,10 @@
     "timezone": "America/Detroit",
     "operating_season": "Dec-Apr",
     "snow_24h": 1.1,
-    "snow_48h": 1.3,
-    "snow_14d": 11.3,
-    "current_temp": 31.6,
-    "conditions": "Clear"
+    "snow_48h": 1.2,
+    "snow_14d": 13.7,
+    "current_temp": 42.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "sundown-mountain",
@@ -5418,8 +5418,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.0,
-    "current_temp": 39.1,
+    "snow_14d": 8.9,
+    "current_temp": 42.4,
     "conditions": "Clear"
   },
   {
@@ -5445,11 +5445,11 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Mar",
-    "snow_24h": 6.8,
-    "snow_48h": 13.5,
-    "snow_14d": 32.8,
-    "current_temp": 23.7,
-    "conditions": "Overcast"
+    "snow_24h": 14.5,
+    "snow_48h": 15.7,
+    "snow_14d": 38.2,
+    "current_temp": 19.4,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "anthony-lakes",
@@ -5474,11 +5474,11 @@
     "webcam_url": null,
     "timezone": "America/Los_Angeles",
     "operating_season": "Dec-Apr",
-    "snow_24h": 7.4,
-    "snow_48h": 16.0,
-    "snow_14d": 35.8,
-    "current_temp": 15.7,
-    "conditions": "Snow"
+    "snow_24h": 17.2,
+    "snow_48h": 17.9,
+    "snow_14d": 33.0,
+    "current_temp": 13.1,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "kelly-canyon",
@@ -5503,11 +5503,11 @@
     "webcam_url": null,
     "timezone": "America/Boise",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.1,
-    "snow_48h": 1.3,
-    "snow_14d": 8.6,
-    "current_temp": 29.3,
-    "conditions": "Partly Cloudy"
+    "snow_24h": 1.2,
+    "snow_48h": 1.5,
+    "snow_14d": 7.1,
+    "current_temp": 24.1,
+    "conditions": "Clear"
   },
   {
     "slug": "pebble-creek",
@@ -5532,11 +5532,11 @@
     "webcam_url": null,
     "timezone": "America/Boise",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.7,
-    "snow_48h": 4.2,
-    "snow_14d": 11.4,
-    "current_temp": 22.3,
-    "conditions": "Mainly Clear"
+    "snow_24h": 3.5,
+    "snow_48h": 4.1,
+    "snow_14d": 9.9,
+    "current_temp": 16.0,
+    "conditions": "Clear"
   },
   {
     "slug": "meadowlark",
@@ -5561,11 +5561,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.4,
-    "snow_48h": 3.1,
-    "snow_14d": 19.9,
-    "current_temp": 7.8,
-    "conditions": "Snow"
+    "snow_24h": 3.1,
+    "snow_48h": 3.8,
+    "snow_14d": 15.3,
+    "current_temp": -3.8,
+    "conditions": "Clear"
   },
   {
     "slug": "sleeping-giant",
@@ -5590,11 +5590,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.6,
+    "snow_24h": 2.8,
     "snow_48h": 3.2,
-    "snow_14d": 18.6,
-    "current_temp": 17.5,
-    "conditions": "Clear"
+    "snow_14d": 14.2,
+    "current_temp": 9.5,
+    "conditions": "Overcast"
   },
   {
     "slug": "blacktail-mountain",
@@ -5619,11 +5619,11 @@
     "webcam_url": null,
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.6,
-    "snow_48h": 2.1,
-    "snow_14d": 13.2,
-    "current_temp": 19.3,
-    "conditions": "Clear"
+    "snow_24h": 2.0,
+    "snow_48h": 2.3,
+    "snow_14d": 15.2,
+    "current_temp": 13.2,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "teton-pass-ski-area",
@@ -5650,9 +5650,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.4,
-    "current_temp": 25.6,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 6.3,
+    "current_temp": 17.0,
+    "conditions": "Clear"
   },
   {
     "slug": "donner-ski-ranch",
@@ -5679,8 +5679,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 13.3,
-    "current_temp": 30.7,
+    "snow_14d": 8.4,
+    "current_temp": 24.1,
     "conditions": "Clear"
   },
   {
@@ -5708,9 +5708,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.8,
-    "current_temp": 28.6,
-    "conditions": "Clear"
+    "snow_14d": 1.9,
+    "current_temp": 39.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "sapphire-valley",
@@ -5737,8 +5737,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.8,
-    "current_temp": 34.0,
+    "snow_14d": 0.9,
+    "current_temp": 36.2,
     "conditions": "Clear"
   },
   {
@@ -5766,8 +5766,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.3,
-    "current_temp": 35.4,
+    "snow_14d": 5.1,
+    "current_temp": 34.6,
     "conditions": "Clear"
   },
   {
@@ -5794,10 +5794,10 @@
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.1,
-    "snow_48h": 0.3,
-    "snow_14d": 8.9,
-    "current_temp": 25.9,
-    "conditions": "Light Snow"
+    "snow_48h": 0.1,
+    "snow_14d": 7.2,
+    "current_temp": 11.7,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "white-pine",
@@ -5823,10 +5823,10 @@
     "timezone": "America/Denver",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 3.8,
-    "current_temp": 20.5,
-    "conditions": "Overcast"
+    "snow_48h": 0.0,
+    "snow_14d": 0.7,
+    "current_temp": 12.8,
+    "conditions": "Clear"
   },
   {
     "slug": "pine-knob",
@@ -5852,10 +5852,10 @@
     "timezone": "America/Detroit",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.8,
-    "snow_14d": 4.8,
-    "current_temp": 31.3,
-    "conditions": "Clear"
+    "snow_48h": 4.7,
+    "snow_14d": 6.1,
+    "current_temp": 45.7,
+    "conditions": "Overcast"
   },
   {
     "slug": "snow-trails",
@@ -5882,9 +5882,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 1.8,
-    "current_temp": 35.0,
-    "conditions": "Clear"
+    "snow_14d": 1.5,
+    "current_temp": 45.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "whistler-blackcomb",
@@ -5909,11 +5909,11 @@
     "webcam_url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
     "timezone": "America/Vancouver",
     "operating_season": "Nov-May",
-    "snow_24h": 1.9,
-    "snow_48h": 2.4,
+    "snow_24h": 0.2,
+    "snow_48h": 0.2,
     "snow_14d": 15.0,
-    "current_temp": 30.4,
-    "conditions": "Mainly Clear"
+    "current_temp": 28.6,
+    "conditions": "Clear"
   },
   {
     "slug": "revelstoke-mountain",
@@ -5938,11 +5938,11 @@
     "webcam_url": "https://www.revelstokemountainresort.com/webcams/",
     "timezone": "America/Vancouver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.6,
-    "snow_48h": 1.2,
-    "snow_14d": 13.3,
-    "current_temp": 31.6,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 0.8,
+    "snow_14d": 11.1,
+    "current_temp": 28.0,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "kicking-horse",
@@ -5967,10 +5967,10 @@
     "webcam_url": "https://kickinghorseresort.com/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.2,
-    "snow_48h": 0.4,
-    "snow_14d": 9.6,
-    "current_temp": 22.8,
+    "snow_24h": 0.1,
+    "snow_48h": 1.1,
+    "snow_14d": 11.7,
+    "current_temp": 16.0,
     "conditions": "Clear"
   },
   {
@@ -5996,11 +5996,11 @@
     "webcam_url": "https://www.sunpeaksresort.com/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 1.5,
-    "snow_48h": 2.6,
-    "snow_14d": 12.4,
-    "current_temp": 21.3,
-    "conditions": "Clear"
+    "snow_24h": 0.8,
+    "snow_48h": 2.7,
+    "snow_14d": 13.0,
+    "current_temp": 17.4,
+    "conditions": "Overcast"
   },
   {
     "slug": "big-white",
@@ -6025,11 +6025,11 @@
     "webcam_url": "https://www.bigwhite.com/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 4.5,
-    "snow_48h": 7.7,
-    "snow_14d": 19.6,
-    "current_temp": 14.0,
-    "conditions": "Clear"
+    "snow_24h": 4.1,
+    "snow_48h": 6.5,
+    "snow_14d": 22.7,
+    "current_temp": 10.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "silver-star",
@@ -6054,11 +6054,11 @@
     "webcam_url": "https://www.skisilverstar.com/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Nov-Apr",
-    "snow_24h": 2.9,
-    "snow_48h": 4.4,
-    "snow_14d": 10.3,
-    "current_temp": 18.6,
-    "conditions": "Clear"
+    "snow_24h": 1.8,
+    "snow_48h": 2.6,
+    "snow_14d": 13.1,
+    "current_temp": 15.1,
+    "conditions": "Overcast"
   },
   {
     "slug": "fernie",
@@ -6083,10 +6083,10 @@
     "webcam_url": "https://skifernie.com/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 11.6,
-    "current_temp": 30.4,
+    "snow_24h": 0.0,
+    "snow_48h": 0.4,
+    "snow_14d": 20.4,
+    "current_temp": 22.9,
     "conditions": "Clear"
   },
   {
@@ -6112,11 +6112,11 @@
     "webcam_url": "https://www.skilouise.com/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Nov-May",
-    "snow_24h": 0.1,
-    "snow_48h": 0.2,
-    "snow_14d": 10.8,
-    "current_temp": 18.1,
-    "conditions": "Clear"
+    "snow_24h": 0.0,
+    "snow_48h": 0.5,
+    "snow_14d": 12.1,
+    "current_temp": 11.6,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "sunshine-village",
@@ -6141,11 +6141,11 @@
     "webcam_url": "https://www.skibanff.com/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Nov-May",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 10.2,
-    "current_temp": 11.8,
-    "conditions": "Snow"
+    "snow_24h": 0.0,
+    "snow_48h": 0.2,
+    "snow_14d": 14.9,
+    "current_temp": 2.5,
+    "conditions": "Clear"
   },
   {
     "slug": "nakiska",
@@ -6172,9 +6172,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.8,
-    "current_temp": 21.2,
-    "conditions": "Light Snow"
+    "snow_14d": 7.2,
+    "current_temp": 13.4,
+    "conditions": "Clear"
   },
   {
     "slug": "marmot-basin",
@@ -6199,10 +6199,10 @@
     "webcam_url": "https://www.skimarmot.com/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Nov-May",
-    "snow_24h": 0.2,
-    "snow_48h": 0.4,
-    "snow_14d": 8.2,
-    "current_temp": 12.7,
+    "snow_24h": 0.1,
+    "snow_48h": 0.9,
+    "snow_14d": 10.8,
+    "current_temp": 6.6,
     "conditions": "Clear"
   },
   {
@@ -6230,9 +6230,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 7.3,
-    "current_temp": 29.5,
-    "conditions": "Overcast"
+    "snow_14d": 4.9,
+    "current_temp": 25.7,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "blue-mountain-on",
@@ -6258,9 +6258,9 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 7.0,
-    "current_temp": 35.6,
+    "snow_48h": 2.7,
+    "snow_14d": 8.6,
+    "current_temp": 40.2,
     "conditions": "Clear"
   },
   {
@@ -6287,10 +6287,10 @@
     "timezone": "America/Toronto",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 9.4,
-    "current_temp": 28.1,
-    "conditions": "Overcast"
+    "snow_48h": 0.0,
+    "snow_14d": 4.6,
+    "current_temp": 22.4,
+    "conditions": "Clear"
   },
   {
     "slug": "le-massif",
@@ -6315,11 +6315,11 @@
     "webcam_url": "https://www.lemassif.com/en/webcams",
     "timezone": "America/Toronto",
     "operating_season": "Nov-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 1.4,
-    "snow_14d": 19.9,
-    "current_temp": 22.6,
-    "conditions": "Overcast"
+    "snow_24h": 0.8,
+    "snow_48h": 1.7,
+    "snow_14d": 8.0,
+    "current_temp": 15.7,
+    "conditions": "Clear"
   },
   {
     "slug": "panorama-mountain",
@@ -6345,9 +6345,9 @@
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 5.9,
-    "current_temp": 27.5,
+    "snow_48h": 0.3,
+    "snow_14d": 10.5,
+    "current_temp": 19.2,
     "conditions": "Clear"
   },
   {
@@ -6373,10 +6373,10 @@
     "webcam_url": "https://www.redresort.com/webcams/",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.7,
-    "snow_48h": 2.3,
-    "snow_14d": 15.0,
-    "current_temp": 27.1,
+    "snow_24h": 1.3,
+    "snow_48h": 2.7,
+    "snow_14d": 21.6,
+    "current_temp": 23.1,
     "conditions": "Clear"
   },
   {
@@ -6402,11 +6402,11 @@
     "webcam_url": "https://www.skiwhitewater.com/webcams/",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 3.8,
-    "snow_48h": 5.2,
-    "snow_14d": 24.6,
-    "current_temp": 22.2,
-    "conditions": "Mainly Clear"
+    "snow_24h": 2.7,
+    "snow_48h": 4.9,
+    "snow_14d": 33.8,
+    "current_temp": 14.1,
+    "conditions": "Clear"
   },
   {
     "slug": "apex-mountain",
@@ -6431,11 +6431,11 @@
     "webcam_url": "https://www.apexresort.com/webcams/",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.5,
-    "snow_48h": 4.0,
-    "snow_14d": 14.1,
-    "current_temp": 17.9,
-    "conditions": "Clear"
+    "snow_24h": 3.6,
+    "snow_48h": 4.5,
+    "snow_14d": 21.0,
+    "current_temp": 17.0,
+    "conditions": "Overcast"
   },
   {
     "slug": "cypress-mountain",
@@ -6460,11 +6460,11 @@
     "webcam_url": "https://www.cypressmountain.com/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 5.3,
-    "snow_48h": 8.7,
-    "snow_14d": 33.2,
-    "current_temp": 29.1,
-    "conditions": "Clear"
+    "snow_24h": 3.1,
+    "snow_48h": 3.6,
+    "snow_14d": 33.0,
+    "current_temp": 28.6,
+    "conditions": "Fog"
   },
   {
     "slug": "grouse-mountain",
@@ -6489,11 +6489,11 @@
     "webcam_url": "https://www.grousemountain.com/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 6.8,
-    "snow_48h": 11.1,
-    "snow_14d": 61.7,
-    "current_temp": 27.4,
-    "conditions": "Clear"
+    "snow_24h": 4.1,
+    "snow_48h": 5.2,
+    "snow_14d": 60.6,
+    "current_temp": 27.2,
+    "conditions": "Fog"
   },
   {
     "slug": "mt-seymour",
@@ -6518,10 +6518,10 @@
     "webcam_url": "https://mtseymour.ca/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 8.0,
-    "snow_48h": 12.6,
-    "snow_14d": 64.9,
-    "current_temp": 28.6,
+    "snow_24h": 4.6,
+    "snow_48h": 6.3,
+    "snow_14d": 65.3,
+    "current_temp": 27.7,
     "conditions": "Clear"
   },
   {
@@ -6547,11 +6547,11 @@
     "webcam_url": "https://www.mountwashington.ca/webcams",
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.9,
-    "snow_48h": 3.9,
-    "snow_14d": 50.6,
-    "current_temp": 25.3,
-    "conditions": "Clear"
+    "snow_24h": 2.0,
+    "snow_48h": 5.5,
+    "snow_14d": 46.0,
+    "current_temp": 24.3,
+    "conditions": "Light Snow"
   },
   {
     "slug": "kimberley",
@@ -6577,10 +6577,10 @@
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 8.0,
-    "current_temp": 28.1,
-    "conditions": "Overcast"
+    "snow_48h": 0.3,
+    "snow_14d": 16.6,
+    "current_temp": 22.4,
+    "conditions": "Clear"
   },
   {
     "slug": "sasquatch-mountain",
@@ -6607,9 +6607,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 2.5,
-    "current_temp": 41.5,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 2.2,
+    "current_temp": 39.9,
+    "conditions": "Clear"
   },
   {
     "slug": "powder-king",
@@ -6634,10 +6634,10 @@
     "webcam_url": null,
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 2.8,
-    "snow_48h": 5.7,
-    "snow_14d": 17.5,
-    "current_temp": 19.6,
+    "snow_24h": 2.0,
+    "snow_48h": 3.5,
+    "snow_14d": 15.0,
+    "current_temp": 23.4,
     "conditions": "Overcast"
   },
   {
@@ -6663,11 +6663,11 @@
     "webcam_url": null,
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 1.7,
-    "snow_48h": 8.8,
-    "snow_14d": 23.7,
-    "current_temp": 16.8,
-    "conditions": "Clear"
+    "snow_24h": 6.0,
+    "snow_48h": 8.4,
+    "snow_14d": 24.2,
+    "current_temp": 15.1,
+    "conditions": "Light Snow"
   },
   {
     "slug": "shames-mountain",
@@ -6692,11 +6692,11 @@
     "webcam_url": null,
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Apr",
-    "snow_24h": 10.4,
-    "snow_48h": 36.7,
-    "snow_14d": 123.4,
-    "current_temp": 14.0,
-    "conditions": "Overcast"
+    "snow_24h": 21.5,
+    "snow_48h": 33.7,
+    "snow_14d": 120.2,
+    "current_temp": 16.0,
+    "conditions": "Heavy Snow"
   },
   {
     "slug": "troll-resort",
@@ -6721,10 +6721,10 @@
     "webcam_url": null,
     "timezone": "America/Vancouver",
     "operating_season": "Dec-Mar",
-    "snow_24h": 3.0,
-    "snow_48h": 4.2,
-    "snow_14d": 14.1,
-    "current_temp": 14.9,
+    "snow_24h": 0.9,
+    "snow_48h": 5.3,
+    "snow_14d": 14.6,
+    "current_temp": 13.2,
     "conditions": "Overcast"
   },
   {
@@ -6750,11 +6750,11 @@
     "webcam_url": "https://www.skicastle.ca/webcams/",
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.2,
-    "snow_48h": 0.2,
-    "snow_14d": 10.7,
-    "current_temp": 23.1,
-    "conditions": "Overcast"
+    "snow_24h": 0.1,
+    "snow_48h": 0.3,
+    "snow_14d": 16.0,
+    "current_temp": 15.6,
+    "conditions": "Clear"
   },
   {
     "slug": "norquay",
@@ -6780,10 +6780,10 @@
     "timezone": "America/Edmonton",
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 5.5,
-    "current_temp": 18.0,
-    "conditions": "Overcast"
+    "snow_48h": 0.0,
+    "snow_14d": 8.5,
+    "current_temp": 11.4,
+    "conditions": "Clear"
   },
   {
     "slug": "canyon-ski-resort",
@@ -6810,8 +6810,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.3,
     "snow_48h": 0.3,
-    "snow_14d": 0.6,
-    "current_temp": 23.6,
+    "snow_14d": 5.9,
+    "current_temp": 18.7,
     "conditions": "Clear"
   },
   {
@@ -6837,11 +6837,11 @@
     "webcam_url": null,
     "timezone": "America/Edmonton",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.7,
-    "snow_48h": 0.7,
-    "snow_14d": 1.7,
-    "current_temp": 20.1,
-    "conditions": "Overcast"
+    "snow_24h": 0.6,
+    "snow_48h": 0.6,
+    "snow_14d": 5.4,
+    "current_temp": 17.0,
+    "conditions": "Clear"
   },
   {
     "slug": "stoneham",
@@ -6866,11 +6866,11 @@
     "webcam_url": "https://www.ski-stoneham.com/webcams/",
     "timezone": "America/Toronto",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.0,
-    "snow_48h": 0.2,
-    "snow_14d": 8.9,
-    "current_temp": 28.3,
-    "conditions": "Overcast"
+    "snow_24h": 0.9,
+    "snow_48h": 0.9,
+    "snow_14d": 6.5,
+    "current_temp": 24.0,
+    "conditions": "Clear"
   },
   {
     "slug": "mont-sutton",
@@ -6897,7 +6897,7 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 6.4,
+    "snow_14d": 9.4,
     "current_temp": 29.3,
     "conditions": "Clear"
   },
@@ -6926,8 +6926,8 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.9,
-    "current_temp": 31.7,
+    "snow_14d": 5.1,
+    "current_temp": 32.1,
     "conditions": "Clear"
   },
   {
@@ -6955,9 +6955,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.7,
-    "current_temp": 30.9,
-    "conditions": "Clear"
+    "snow_14d": 5.1,
+    "current_temp": 30.5,
+    "conditions": "Partly Cloudy"
   },
   {
     "slug": "owls-head",
@@ -6984,8 +6984,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.0,
-    "current_temp": 31.4,
+    "snow_14d": 4.9,
+    "current_temp": 32.0,
     "conditions": "Clear"
   },
   {
@@ -7012,10 +7012,10 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.6,
-    "snow_14d": 9.7,
-    "current_temp": 27.5,
-    "conditions": "Overcast"
+    "snow_48h": 0.0,
+    "snow_14d": 5.5,
+    "current_temp": 23.4,
+    "conditions": "Clear"
   },
   {
     "slug": "sommet-saint-sauveur",
@@ -7042,8 +7042,8 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 9.6,
-    "current_temp": 30.9,
+    "snow_14d": 3.7,
+    "current_temp": 23.9,
     "conditions": "Clear"
   },
   {
@@ -7070,10 +7070,10 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
-    "snow_48h": 0.1,
-    "snow_14d": 10.3,
-    "current_temp": 28.6,
-    "conditions": "Overcast"
+    "snow_48h": 0.0,
+    "snow_14d": 5.5,
+    "current_temp": 22.2,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "tremblant",
@@ -7100,9 +7100,9 @@
     "operating_season": "Nov-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 7.3,
-    "current_temp": 29.5,
-    "conditions": "Overcast"
+    "snow_14d": 4.9,
+    "current_temp": 25.7,
+    "conditions": "Mainly Clear"
   },
   {
     "slug": "horseshoe-resort",
@@ -7128,9 +7128,9 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 2.9,
-    "current_temp": 31.4,
+    "snow_48h": 1.1,
+    "snow_14d": 7.1,
+    "current_temp": 37.1,
     "conditions": "Clear"
   },
   {
@@ -7157,9 +7157,9 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 2.8,
-    "current_temp": 32.9,
+    "snow_48h": 1.1,
+    "snow_14d": 6.5,
+    "current_temp": 37.9,
     "conditions": "Clear"
   },
   {
@@ -7185,11 +7185,11 @@
     "webcam_url": null,
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 11.8,
-    "current_temp": 27.2,
-    "conditions": "Clear"
+    "snow_24h": 0.3,
+    "snow_48h": 0.3,
+    "snow_14d": 12.3,
+    "current_temp": 38.3,
+    "conditions": "Overcast"
   },
   {
     "slug": "lakeridge",
@@ -7215,10 +7215,10 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 2.0,
-    "current_temp": 32.8,
-    "conditions": "Partly Cloudy"
+    "snow_48h": 0.3,
+    "snow_14d": 2.4,
+    "current_temp": 37.7,
+    "conditions": "Clear"
   },
   {
     "slug": "calabogie-peaks",
@@ -7244,10 +7244,10 @@
     "timezone": "America/Toronto",
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
-    "snow_48h": 0.0,
-    "snow_14d": 5.3,
-    "current_temp": 33.8,
-    "conditions": "Overcast"
+    "snow_48h": 0.6,
+    "snow_14d": 2.9,
+    "current_temp": 30.9,
+    "conditions": "Clear"
   },
   {
     "slug": "crabbe-mountain",
@@ -7274,9 +7274,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 3.5,
-    "current_temp": 31.7,
-    "conditions": "Overcast"
+    "snow_14d": 7.7,
+    "current_temp": 35.1,
+    "conditions": "Clear"
   },
   {
     "slug": "ski-wentworth",
@@ -7303,9 +7303,9 @@
     "operating_season": "Dec-Apr",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 16.4,
+    "snow_14d": 2.6,
     "current_temp": 30.9,
-    "conditions": "Fog"
+    "conditions": "Clear"
   },
   {
     "slug": "marble-mountain",
@@ -7330,11 +7330,11 @@
     "webcam_url": null,
     "timezone": "America/St_Johns",
     "operating_season": "Dec-Apr",
-    "snow_24h": 0.1,
-    "snow_48h": 0.1,
-    "snow_14d": 16.5,
-    "current_temp": 23.4,
-    "conditions": "Snow"
+    "snow_24h": 0.0,
+    "snow_48h": 0.2,
+    "snow_14d": 8.0,
+    "current_temp": 23.2,
+    "conditions": "Clear"
   },
   {
     "slug": "poley-mountain",
@@ -7361,9 +7361,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 4.7,
-    "current_temp": 32.8,
-    "conditions": "Overcast"
+    "snow_14d": 8.0,
+    "current_temp": 36.5,
+    "conditions": "Clear"
   },
   {
     "slug": "camp-fortune",
@@ -7390,9 +7390,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 8.4,
-    "current_temp": 31.8,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 3.3,
+    "current_temp": 26.0,
+    "conditions": "Clear"
   },
   {
     "slug": "edelweiss-valley",
@@ -7419,9 +7419,9 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 5.9,
-    "current_temp": 32.9,
-    "conditions": "Partly Cloudy"
+    "snow_14d": 3.1,
+    "current_temp": 27.3,
+    "conditions": "Clear"
   },
   {
     "slug": "gray-rocks",
@@ -7448,8 +7448,8 @@
     "operating_season": "Dec-Mar",
     "snow_24h": 0.0,
     "snow_48h": 0.0,
-    "snow_14d": 9.2,
-    "current_temp": 29.0,
-    "conditions": "Mainly Clear"
+    "snow_14d": 4.5,
+    "current_temp": 23.6,
+    "conditions": "Clear"
   }
 ]
